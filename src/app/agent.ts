@@ -1,4 +1,6 @@
 import openai from "openai"
+import { config } from "dotenv"
+config()
 import { HARNESS_PROMPT } from "./config.js"
 
 export interface IMessage {
